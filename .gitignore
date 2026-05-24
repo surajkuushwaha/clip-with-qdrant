@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# Model / HF cache (if ever placed locally)
+.cache/
+*.bin
+*.safetensors
+
+# Project artifacts
+export_errors.log
+vectors/
+images/*
+!images/.gitkeep
+
+# Env / secrets
+.env
+*.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
